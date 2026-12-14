@@ -80,3 +80,12 @@ I used Claude to write most of the initial code and to help with debugging. I us
 - Only the status can be edited from the screen, not the company or role.
 - The API address is fixed to localhost, and the app is not deployed online.
 - Tests were run manually; there are no automated tests.
+
+## Application Architecture
+
+React (port 5173) -> Express API on Node.js (port 5000) -> Mongoose -> MongoDB Atlas
+
+- GET /api/applications: list applications
+- POST /api/applications: add an application
+- PUT /api/applications/:id: update status
+- DELETE /api/applications/:id: delete an application
